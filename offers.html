@@ -3,109 +3,119 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>موسيقاتي | MOSIQATI — العروض الخاصة</title>
+    <title>موسيقاتي - العروض الخاصة</title>
     <link rel="stylesheet" href="style.css">
+    <style>
+        .countdown-box { display:flex; gap:15px; margin:15px 0; }
+        .countdown-unit { background:#1565C0; color:white; padding:10px 16px; border-radius:8px; text-align:center; min-width:60px; }
+        .countdown-unit span { display:block; font-size:26px; font-weight:bold; line-height:1; }
+        .countdown-unit small { font-size:11px; opacity:0.85; }
+        .vip-box { background:linear-gradient(135deg,#F57F17,#FF8F00); color:white; border-radius:15px; padding:40px; text-align:center; margin:30px 0; }
+        .vip-box h2 { font-size:32px; margin-bottom:12px; }
+        .vip-box p { font-size:17px; margin-bottom:20px; opacity:0.92; }
+        .btn-white { background:white; color:#F57F17; display:inline-block; padding:12px 30px; border-radius:28px; text-decoration:none; font-weight:bold; font-size:16px; }
+    </style>
 </head>
 <body>
 
-<header id="mainHeader">
+<header>
     <nav>
-        <div class="logo">🎵 MOSIQATI</div>
+        <div class="logo">🎵 موسيقا<span>تي</span></div>
         <ul>
             <li><a href="index.html">الرئيسية</a></li>
             <li><a href="store.html">المتجر</a></li>
             <li><a href="gifts.html">الهدايا</a></li>
-            <li><a href="offers.html" class="active">العروض</a></li>
+            <li><a href="offers.html" class="active">العروض الخاصة</a></li>
             <li><a href="about.html">نحن من</a></li>
-            <li><a href="contact.html" class="nav-cta">تواصل معنا</a></li>
+            <li><a href="contact.html">تواصل معنا</a></li>
         </ul>
     </nav>
 </header>
 
 <div class="page-banner">
-    <h1>🏷️ العروض <span>الخاصة</span></h1>
+    <h1>🏷️ العروض الخاصة</h1>
     <p>أفضل الأسعار — لفترة محدودة لا تفوّتها!</p>
 </div>
 
 <div class="section">
 
-    <!-- Countdown -->
-    <div class="countdown reveal">
-        <h2>⚡ فلاش سيل — ينتهي قريباً!</h2>
-        <p>خصومات حصرية على منتجات مختارة — اغتنم الفرصة الآن</p>
-        <div class="cd-units">
-            <div class="cd-unit"><span id="cd-days">02</span><small>أيام</small></div>
-            <div class="cd-unit"><span id="cd-hours">14</span><small>ساعة</small></div>
-            <div class="cd-unit"><span id="cd-mins">35</span><small>دقيقة</small></div>
-            <div class="cd-unit"><span id="cd-secs">20</span><small>ثانية</small></div>
+    <!-- Flash Sale Countdown -->
+    <div style="background:#ffebee; border:2px solid #e53935; border-radius:15px; padding:30px; text-align:center; margin-bottom:35px;">
+        <h2 style="color:#e53935; font-size:28px; margin-bottom:8px;">⚡ فلاش سيل — ينتهي قريباً!</h2>
+        <p style="color:#555; margin-bottom:15px;">خصومات حصرية على منتجات مختارة لفترة محدودة</p>
+        <div class="countdown-box" style="justify-content:center;" id="countdown">
+            <div class="countdown-unit" style="background:#e53935;"><span id="cd-days">02</span><small>أيام</small></div>
+            <div class="countdown-unit" style="background:#e53935;"><span id="cd-hours">14</span><small>ساعة</small></div>
+            <div class="countdown-unit" style="background:#e53935;"><span id="cd-mins">35</span><small>دقيقة</small></div>
+            <div class="countdown-unit" style="background:#e53935;"><span id="cd-secs">20</span><small>ثانية</small></div>
         </div>
     </div>
 
-    <h2 class="section-title">العروض <span>الحالية</span></h2>
+    <h2 class="section-title">العروض الحالية</h2>
+    <div class="offers-list">
 
-    <div>
-        <div class="offer-card reveal">
-            <div class="offer-pct"><span class="num">30%</span><span class="lbl">خصم</span></div>
+        <div class="offer-card">
+            <div class="offer-badge">30%<small>خصم</small></div>
             <div class="offer-info">
                 <h3>🎸 تخفيضات الصيف على الجيتارات</h3>
                 <p>جميع موديلات الجيتار الكلاسيكي والكهربائي — من 150 دينار بدلاً من 215</p>
-                <a href="store.html" class="btn-sm">تسوق الآن ←</a>
+                <a href="store.html" class="btn-small">تسوق الآن</a>
             </div>
         </div>
 
-        <div class="offer-card reveal">
-            <div class="offer-pct" style="background:linear-gradient(135deg,#7c3aed,#a855f7);"><span class="num">20%</span><span class="lbl">خصم</span></div>
+        <div class="offer-card gold">
+            <div class="offer-badge">20%<small>خصم</small></div>
             <div class="offer-info">
                 <h3>🎹 عروض البيانو والكيبورد</h3>
                 <p>خصم 20% على جميع البيانوات الرقمية والكيبوردات — ينتهي نهاية الشهر</p>
-                <a href="store.html" class="btn-sm">تسوق الآن ←</a>
+                <a href="store.html" class="btn-small">تسوق الآن</a>
             </div>
         </div>
 
-        <div class="offer-card reveal">
-            <div class="offer-pct" style="background:linear-gradient(135deg,#16a34a,#22c55e);"><span class="num">🚚</span><span class="lbl">مجاني</span></div>
+        <div class="offer-card green">
+            <div class="offer-badge">مجاني</div>
             <div class="offer-info">
-                <h3>شحن مجاني لأي طلب فوق 100 دينار</h3>
-                <p>لجميع محافظات الأردن — لا حاجة لأي كود خصم، تلقائياً</p>
-                <a href="store.html" class="btn-sm">اطلب الآن ←</a>
+                <h3>🚚 شحن مجاني لأي طلب فوق 100 دينار</h3>
+                <p>لجميع محافظات الأردن — لا حاجة لكود خصم</p>
+                <a href="store.html" class="btn-small">اطلب الآن</a>
             </div>
         </div>
 
-        <div class="offer-card reveal">
-            <div class="offer-pct" style="background:linear-gradient(135deg,#b45309,#d97706);"><span class="num">باقة</span><span class="lbl">خاصة</span></div>
+        <div class="offer-card" style="border-right-color:#6a1b9a;">
+            <div class="offer-badge" style="background:#6a1b9a;">باقة</div>
             <div class="offer-info">
                 <h3>🎵 باقة الاستوديو الكاملة</h3>
-                <p>درمز + كيبورد + ميكروفون + مضخم صوت — وفّر 15% عند الشراء كباقة</p>
-                <a href="contact.html" class="btn-sm">استفسر الآن ←</a>
+                <p>درمز + كيبورد + ميكروفون + مضخم صوت — وفّر 15% عند الشراء معاً</p>
+                <a href="contact.html" class="btn-small">استفسر الآن</a>
             </div>
         </div>
 
-        <div class="offer-card reveal">
-            <div class="offer-pct" style="background:linear-gradient(135deg,#0e7490,#0891b2);"><span class="num">10%</span><span class="lbl">خصم</span></div>
+        <div class="offer-card" style="border-right-color:#00695c;">
+            <div class="offer-badge" style="background:#00695c;">10%<small>خصم</small></div>
             <div class="offer-info">
                 <h3>🪗 أسبوع الآلات الشرقية</h3>
-                <p>خصم 10% على العود، الدربكة، الناي، والكمان — هذا الأسبوع فقط</p>
-                <a href="store.html" class="btn-sm">تسوق الآن ←</a>
+                <p>خصم 10% على العود، الدربكة، الناي، والكمان — الأسبوع فقط</p>
+                <a href="store.html" class="btn-small">تسوق الآن</a>
             </div>
         </div>
+
     </div>
 
-    <!-- VIP Section -->
-    <div class="reveal" style="background:linear-gradient(135deg,rgba(124,58,237,0.25),rgba(245,166,35,0.15)); border:1px solid rgba(245,166,35,0.3); border-radius:24px; padding:50px; text-align:center; margin-top:50px;">
-        <div style="font-size:60px; margin-bottom:16px;">⭐</div>
-        <h2 style="font-size:36px; font-weight:900; margin-bottom:14px;">انضم لعضوية <span style="background:linear-gradient(135deg,var(--gold),var(--gold2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;">VIP</span></h2>
-        <p style="color:var(--text-dim); font-size:18px; margin-bottom:30px; max-width:600px; margin-left:auto; margin-right:auto; line-height:1.7;">احصل على خصم 10% دائم على جميع المشتريات + عروض حصرية مبكرة + أولوية التوصيل والدعم</p>
-        <a href="contact.html" class="btn-gold">سجّل الآن — مجاناً تماماً</a>
+    <!-- VIP Box -->
+    <div class="vip-box">
+        <h2>⭐ انضم لعضوية VIP</h2>
+        <p>احصل على خصم 10% دائم على جميع المشتريات + عروض حصرية + أولوية التوصيل</p>
+        <a href="contact.html" class="btn-white">سجّل الآن — مجاناً</a>
     </div>
 
     <!-- Terms -->
-    <div class="reveal" style="background:var(--card); border:1px solid var(--border); border-radius:18px; padding:30px; margin-top:40px;">
-        <h3 style="color:var(--gold); font-size:20px; margin-bottom:18px;">📋 شروط العروض</h3>
-        <ul style="color:var(--text-dim); line-height:2.2; padding-right:20px; font-size:15px;">
+    <div style="background:white; border-radius:12px; padding:25px; box-shadow:0 2px 8px rgba(0,0,0,0.07);">
+        <h3 style="color:#1565C0; margin-bottom:15px;">📋 شروط العروض</h3>
+        <ul style="color:#555; line-height:2; padding-right:20px;">
             <li>الخصومات لا تتجمع مع بعضها إلا حيث يُشار صراحةً</li>
             <li>العروض سارية لحين نفاد الكمية أو انتهاء المدة المحددة</li>
-            <li>يحق لـ موسيقاتي تعديل أو إلغاء العروض في أي وقت دون إشعار مسبق</li>
-            <li>للاستفسار عن عرض بعينه تواصل معنا عبر <a href="contact.html" style="color:var(--gold);">صفحة التواصل</a></li>
+            <li>يحق لـ موسيقاتي تعديل أو إلغاء العروض في أي وقت</li>
+            <li>للاستفسار عن عرض معين تواصل معنا عبر صفحة <a href="contact.html" style="color:#1565C0;">تواصل معنا</a></li>
         </ul>
     </div>
 
@@ -114,7 +124,7 @@
 <footer>
     <div class="footer-grid">
         <div>
-            <div class="footer-logo">🎵 MOSIQATI</div>
+            <h3>🎵 موسيقاتي</h3>
             <p>الرائد في بيع الآلات الموسيقية في الأردن منذ عام 2010.</p>
         </div>
         <div>
@@ -134,11 +144,11 @@
         </div>
     </div>
     <div class="footer-bottom">
-        <p>© 2026 موسيقاتي MOSIQATI — جميع الحقوق محفوظة</p>
+        <p>© 2026 موسيقاتي - جميع الحقوق محفوظة</p>
     </div>
 </footer>
 
-<div class="notification" id="notification"></div>
+<div class="notification" id="notification">✅ تمت الإضافة إلى السلة!</div>
 <script src="script.js"></script>
 </body>
 </html>

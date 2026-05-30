@@ -3,164 +3,148 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>موسيقاتي | MOSIQATI — المتجر</title>
+    <title>موسيقاتي - المتجر</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header id="mainHeader">
+<header>
     <nav>
-        <div class="logo">🎵 MOSIQATI</div>
+        <div class="logo">🎵 موسيقا<span>تي</span></div>
         <ul>
             <li><a href="index.html">الرئيسية</a></li>
             <li><a href="store.html" class="active">المتجر</a></li>
             <li><a href="gifts.html">الهدايا</a></li>
-            <li><a href="offers.html">العروض</a></li>
+            <li><a href="offers.html">العروض الخاصة</a></li>
             <li><a href="about.html">نحن من</a></li>
-            <li><a href="contact.html" class="nav-cta">تواصل معنا</a></li>
+            <li><a href="contact.html">تواصل معنا</a></li>
         </ul>
     </nav>
 </header>
 
 <div class="page-banner">
-    <h1>🎸 <span>المتجر</span></h1>
-    <p>تشكيلة واسعة من أفضل الآلات الموسيقية العالمية</p>
+    <h1>🎸 المتجر</h1>
+    <p>تشكيلة واسعة من أفضل الآلات الموسيقية</p>
 </div>
 
 <div class="section">
-    <!-- Filter Tabs -->
-    <div class="filter-tabs">
-        <button class="filter-tab active" onclick="filterProducts('all',this)">🎵 الكل</button>
-        <button class="filter-tab" onclick="filterProducts('guitar',this)">🎸 جيتار</button>
-        <button class="filter-tab" onclick="filterProducts('piano',this)">🎹 بيانو وكيبورد</button>
-        <button class="filter-tab" onclick="filterProducts('drums',this)">🥁 إيقاع</button>
-        <button class="filter-tab" onclick="filterProducts('strings',this)">🪗 وتريات</button>
-        <button class="filter-tab" onclick="filterProducts('wind',this)">🎺 نفخيات</button>
+    <!-- Filter Buttons -->
+    <div style="display:flex; gap:10px; flex-wrap:wrap; margin-bottom:30px; justify-content:center;">
+        <button class="btn-small filter-btn active-filter" onclick="filterProducts('all', this)">الكل</button>
+        <button class="btn-small filter-btn" onclick="filterProducts('guitar', this)" style="background:#6a1b9a;">جيتار</button>
+        <button class="btn-small filter-btn" onclick="filterProducts('piano', this)" style="background:#00695c;">بيانو وكيبورد</button>
+        <button class="btn-small filter-btn" onclick="filterProducts('drums', this)" style="background:#bf360c;">إيقاع</button>
+        <button class="btn-small filter-btn" onclick="filterProducts('strings', this)" style="background:#e65100;">وتريات</button>
+        <button class="btn-small filter-btn" onclick="filterProducts('wind', this)" style="background:#1565C0;">نفخيات</button>
     </div>
 
     <div class="products-grid" id="storeGrid">
 
-        <div class="product-card reveal" data-cat="guitar">
-            <span class="badge badge-hot">🔥 الأكثر مبيعاً</span>
+        <!-- GUITARS -->
+        <div class="product-card" data-cat="guitar">
+            <span class="badge badge-new">جديد</span>
             <span class="product-icon">🎸</span>
             <h3>جيتار كلاسيكي</h3>
             <p>خشب أرز طبيعي، 6 أوتار، للمبتدئين والمحترفين</p>
             <div class="price">150 دينار</div>
-            <button class="btn-add" onclick="addToCart('جيتار كلاسيكي')">أضف للسلة</button>
+            <button class="btn-small" onclick="addToCart('جيتار كلاسيكي')">أضف للسلة</button>
         </div>
 
-        <div class="product-card reveal" data-cat="guitar">
+        <div class="product-card" data-cat="guitar">
             <span class="badge badge-sale">خصم 15%</span>
             <span class="product-icon">🎸</span>
             <h3>جيتار كهربائي Fender</h3>
-            <p>جسم صلب، 22 فريت، صوت احترافي لكل الأنواع</p>
-            <div class="price">480 دينار <span class="price-old">565</span></div>
-            <button class="btn-add" onclick="addToCart('جيتار كهربائي Fender')">أضف للسلة</button>
+            <p>جيتار كهربائي احترافي، جسم صلب، 22 فريت</p>
+            <div class="price">480 دينار</div>
+            <button class="btn-small" onclick="addToCart('جيتار كهربائي Fender')">أضف للسلة</button>
         </div>
 
-        <div class="product-card reveal" data-cat="guitar">
-            <span class="badge badge-new">جديد</span>
+        <div class="product-card" data-cat="guitar">
             <span class="product-icon">🎸</span>
-            <h3>جيتار باس 4 أوتار</h3>
-            <p>مناسب لجميع أنواع الموسيقى، مع حقيبة الحمل</p>
+            <h3>جيتار باس</h3>
+            <p>4 أوتار، مناسب لجميع أنواع الموسيقى</p>
             <div class="price">220 دينار</div>
-            <button class="btn-add" onclick="addToCart('جيتار باس')">أضف للسلة</button>
+            <button class="btn-small" onclick="addToCart('جيتار باس')">أضف للسلة</button>
         </div>
 
-        <div class="product-card reveal" data-cat="piano">
+        <!-- PIANO -->
+        <div class="product-card" data-cat="piano">
             <span class="badge badge-sale">خصم 20%</span>
             <span class="product-icon">🎹</span>
             <h3>بيانو رقمي 88 مفتاح</h3>
-            <p>حساسية لمس متكاملة، صوت احترافي، مثالي للبيت</p>
-            <div class="price">640 دينار <span class="price-old">800</span></div>
-            <button class="btn-add" onclick="addToCart('بيانو رقمي 88 مفتاح')">أضف للسلة</button>
+            <p>صوت احترافي، حساسية لمس، مثالي للبيت</p>
+            <div class="price">640 دينار</div>
+            <button class="btn-small" onclick="addToCart('بيانو رقمي 88 مفتاح')">أضف للسلة</button>
         </div>
 
-        <div class="product-card reveal" data-cat="piano">
+        <div class="product-card" data-cat="piano">
             <span class="badge badge-new">جديد</span>
             <span class="product-icon">🎹</span>
             <h3>كيبورد 61 مفتاح</h3>
             <p>400 صوت، 150 إيقاع، مدمج مع سماعات</p>
             <div class="price">180 دينار</div>
-            <button class="btn-add" onclick="addToCart('كيبورد 61 مفتاح')">أضف للسلة</button>
+            <button class="btn-small" onclick="addToCart('كيبورد 61 مفتاح')">أضف للسلة</button>
         </div>
 
-        <div class="product-card reveal" data-cat="piano">
-            <span class="badge badge-hot">🏅 مميز</span>
-            <span class="product-icon">🎹</span>
-            <h3>أورغ كنيسة احترافي</h3>
-            <p>76 مفتاح، صوت أورغ أصيل، مناسب للكنيسة والمسرح</p>
-            <div class="price">1200 دينار</div>
-            <button class="btn-add" onclick="addToCart('أورغ احترافي')">أضف للسلة</button>
-        </div>
-
-        <div class="product-card reveal" data-cat="drums">
+        <!-- DRUMS -->
+        <div class="product-card" data-cat="drums">
             <span class="product-icon">🥁</span>
             <h3>طقم درمز أكوستيك</h3>
-            <p>5 قطع كامل التجهيزات، حامل وطبلة ثلاثية</p>
+            <p>5 قطع، كامل التجهيزات، حامل وطبلة ثلاثية</p>
             <div class="price">350 دينار</div>
-            <button class="btn-add" onclick="addToCart('طقم درمز أكوستيك')">أضف للسلة</button>
+            <button class="btn-small" onclick="addToCart('طقم درمز أكوستيك')">أضف للسلة</button>
         </div>
 
-        <div class="product-card reveal" data-cat="drums">
+        <div class="product-card" data-cat="drums">
             <span class="badge badge-new">جديد</span>
             <span class="product-icon">🥁</span>
-            <h3>درمز إلكتروني صامت</h3>
-            <p>مثالي للتدريب في البيت، صوت سماعات قابل للضبط</p>
+            <h3>درمز إلكتروني</h3>
+            <p>صامت تقريباً، مناسب للبيت والتدريب</p>
             <div class="price">520 دينار</div>
-            <button class="btn-add" onclick="addToCart('درمز إلكتروني')">أضف للسلة</button>
+            <button class="btn-small" onclick="addToCart('درمز إلكتروني')">أضف للسلة</button>
         </div>
 
-        <div class="product-card reveal" data-cat="drums">
-            <span class="badge badge-hot">🔥 شعبي</span>
+        <div class="product-card" data-cat="drums">
             <span class="product-icon">🪘</span>
-            <h3>دربكة شرقية طين</h3>
-            <p>صنع يدوي تقليدي، صوت مدوّي أصيل</p>
+            <h3>دربكة شرقية</h3>
+            <p>طين أصيل، صوت مدوّ، مناسب للموسيقى الشرقية</p>
             <div class="price">65 دينار</div>
-            <button class="btn-add" onclick="addToCart('دربكة شرقية')">أضف للسلة</button>
+            <button class="btn-small" onclick="addToCart('دربكة شرقية')">أضف للسلة</button>
         </div>
 
-        <div class="product-card reveal" data-cat="strings">
-            <span class="badge badge-hot">🏅 مميز</span>
+        <!-- STRINGS -->
+        <div class="product-card" data-cat="strings">
             <span class="product-icon">🪗</span>
             <h3>عود عربي أصيل</h3>
             <p>خشب طبيعي، 11 وتر، صنع يدوي بالكامل</p>
             <div class="price">200 دينار</div>
-            <button class="btn-add" onclick="addToCart('عود عربي')">أضف للسلة</button>
+            <button class="btn-small" onclick="addToCart('عود عربي أصيل')">أضف للسلة</button>
         </div>
 
-        <div class="product-card reveal" data-cat="strings">
+        <div class="product-card" data-cat="strings">
             <span class="badge badge-sale">خصم 10%</span>
             <span class="product-icon">🎻</span>
             <h3>كمان كلاسيكي</h3>
-            <p>مع الحقيبة والقوس والرزين، مناسب للمبتدئين</p>
-            <div class="price">160 دينار <span class="price-old">178</span></div>
-            <button class="btn-add" onclick="addToCart('كمان كلاسيكي')">أضف للسلة</button>
+            <p>مناسب للمبتدئين، مع الحقيبة والقوس والرزين</p>
+            <div class="price">160 دينار</div>
+            <button class="btn-small" onclick="addToCart('كمان كلاسيكي')">أضف للسلة</button>
         </div>
 
-        <div class="product-card reveal" data-cat="wind">
+        <!-- WIND -->
+        <div class="product-card" data-cat="wind">
             <span class="product-icon">🎺</span>
             <h3>ترومبيت نحاسية</h3>
-            <p>نحاس عالي الجودة، مع حقيبة الحمل والمونيق</p>
+            <p>نحاس عالي الجودة، مع حقيبة الحمل</p>
             <div class="price">280 دينار</div>
-            <button class="btn-add" onclick="addToCart('ترومبيت')">أضف للسلة</button>
+            <button class="btn-small" onclick="addToCart('ترومبيت نحاسية')">أضف للسلة</button>
         </div>
 
-        <div class="product-card reveal" data-cat="wind">
-            <span class="badge badge-new">جديد</span>
+        <div class="product-card" data-cat="wind">
             <span class="product-icon">🎷</span>
             <h3>ساكسفون ألطو</h3>
-            <p>نحاس ذهبي، مناسب للجاز والموسيقى الكلاسيكية</p>
+            <p>نحاس ذهبي، مناسب للجاز والكلاسيك</p>
             <div class="price">450 دينار</div>
-            <button class="btn-add" onclick="addToCart('ساكسفون')">أضف للسلة</button>
-        </div>
-
-        <div class="product-card reveal" data-cat="wind">
-            <span class="product-icon">🪈</span>
-            <h3>ناي شرقي</h3>
-            <p>ريد طبيعي، أصيل الصوت، عدة درجات متاحة</p>
-            <div class="price">35 دينار</div>
-            <button class="btn-add" onclick="addToCart('ناي شرقي')">أضف للسلة</button>
+            <button class="btn-small" onclick="addToCart('ساكسفون ألطو')">أضف للسلة</button>
         </div>
 
     </div>
@@ -169,7 +153,7 @@
 <footer>
     <div class="footer-grid">
         <div>
-            <div class="footer-logo">🎵 MOSIQATI</div>
+            <h3>🎵 موسيقاتي</h3>
             <p>الرائد في بيع الآلات الموسيقية في الأردن منذ عام 2010.</p>
         </div>
         <div>
@@ -189,11 +173,11 @@
         </div>
     </div>
     <div class="footer-bottom">
-        <p>© 2026 موسيقاتي MOSIQATI — جميع الحقوق محفوظة</p>
+        <p>© 2026 موسيقاتي - جميع الحقوق محفوظة</p>
     </div>
 </footer>
 
-<div class="notification" id="notification"></div>
+<div class="notification" id="notification">✅ تمت الإضافة إلى السلة!</div>
 <script src="script.js"></script>
 </body>
 </html>

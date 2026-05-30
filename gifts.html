@@ -3,151 +3,142 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>موسيقاتي | MOSIQATI — الهدايا</title>
+    <title>موسيقاتي - الهدايا</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header id="mainHeader">
+<header>
     <nav>
-        <div class="logo">🎵 MOSIQATI</div>
+        <div class="logo">🎵 موسيقا<span>تي</span></div>
         <ul>
             <li><a href="index.html">الرئيسية</a></li>
             <li><a href="store.html">المتجر</a></li>
             <li><a href="gifts.html" class="active">الهدايا</a></li>
-            <li><a href="offers.html">العروض</a></li>
+            <li><a href="offers.html">العروض الخاصة</a></li>
             <li><a href="about.html">نحن من</a></li>
-            <li><a href="contact.html" class="nav-cta">تواصل معنا</a></li>
+            <li><a href="contact.html">تواصل معنا</a></li>
         </ul>
     </nav>
 </header>
 
 <div class="page-banner">
-    <h1>🎁 الهدايا <span>الموسيقية</span></h1>
+    <h1>🎁 الهدايا الموسيقية</h1>
     <p>هدايا مميزة لكل محب للموسيقى — مثالية لكل المناسبات</p>
 </div>
 
 <div class="section">
-
-    <!-- Guide chips -->
-    <div style="display:flex; gap:12px; flex-wrap:wrap; justify-content:center; margin-bottom:50px;">
-        <div style="background:rgba(245,166,35,0.1); border:1px solid rgba(245,166,35,0.3); color:var(--gold); padding:10px 22px; border-radius:25px; font-weight:600; font-size:14px;">👶 للأطفال</div>
-        <div style="background:rgba(124,58,237,0.1); border:1px solid rgba(124,58,237,0.3); color:#a78bfa; padding:10px 22px; border-radius:25px; font-weight:600; font-size:14px;">🎓 للطلاب</div>
-        <div style="background:rgba(34,197,94,0.1); border:1px solid rgba(34,197,94,0.3); color:#4ade80; padding:10px 22px; border-radius:25px; font-weight:600; font-size:14px;">🎸 للمحترفين</div>
-        <div style="background:rgba(239,68,68,0.1); border:1px solid rgba(239,68,68,0.3); color:#f87171; padding:10px 22px; border-radius:25px; font-weight:600; font-size:14px;">💝 للمناسبات</div>
-    </div>
-
-    <h2 class="section-title">اختر <span>الهدية المثالية</span></h2>
+    <h2 class="section-title">اختر الهدية المثالية</h2>
 
     <div class="gifts-grid">
 
-        <div class="gift-card reveal">
+        <div class="gift-card">
             <div class="gift-img">🎁</div>
-            <div class="gift-body">
+            <div class="gift-info">
                 <h3>باقة المبتدئ الشاملة</h3>
                 <p>جيتار كلاسيكي + كتاب تعليمي + كابو + أوتار احتياطية + حقيبة</p>
                 <div class="gift-price">185 دينار</div>
-                <button class="btn-add" onclick="addToCart('باقة المبتدئ الشاملة')">أضف للسلة</button>
+                <button class="btn-small" onclick="addToCart('باقة المبتدئ الشاملة')">أضف للسلة</button>
             </div>
         </div>
 
-        <div class="gift-card reveal">
+        <div class="gift-card">
             <div class="gift-img">🎀</div>
-            <div class="gift-body">
+            <div class="gift-info">
                 <h3>بطاقة هدية موسيقاتي</h3>
-                <p>دع المُهدى له يختار ما يريد بنفسه! صالحة لمدة سنة كاملة</p>
+                <p>دع المُهدى له يختار ما يريد بنفسه! صالحة لمدة سنة</p>
                 <div class="gift-price">50 / 100 / 200 دينار</div>
-                <button class="btn-add" onclick="addToCart('بطاقة هدية موسيقاتي')">اشتري الآن</button>
+                <button class="btn-small" onclick="addToCart('بطاقة هدية')">اشتري الآن</button>
             </div>
         </div>
 
-        <div class="gift-card reveal">
+        <div class="gift-card">
             <div class="gift-img">🎶</div>
-            <div class="gift-body">
+            <div class="gift-info">
                 <h3>طقم العناية بالآلة</h3>
                 <p>زيت الأوتار، منظف الجسم، قطعة التلميع، حقيبة تخزين</p>
                 <div class="gift-price">35 دينار</div>
-                <button class="btn-add" onclick="addToCart('طقم العناية بالآلة')">أضف للسلة</button>
+                <button class="btn-small" onclick="addToCart('طقم العناية بالآلة')">أضف للسلة</button>
             </div>
         </div>
 
-        <div class="gift-card reveal">
-            <div class="gift-img">📚</div>
-            <div class="gift-body">
+        <div class="gift-card">
+            <div class="gift-img">🎵</div>
+            <div class="gift-info">
                 <h3>مكتبة النوتات الموسيقية</h3>
-                <p>مجموعة 10 كتب لمختلف الآلات والمستويات</p>
+                <p>مجموعة 10 كتب نوتات لمختلف الآلات والمستويات</p>
                 <div class="gift-price">45 دينار</div>
-                <button class="btn-add" onclick="addToCart('مكتبة النوتات الموسيقية')">أضف للسلة</button>
+                <button class="btn-small" onclick="addToCart('مكتبة النوتات')">أضف للسلة</button>
             </div>
         </div>
 
-        <div class="gift-card reveal">
+        <div class="gift-card">
             <div class="gift-img">🎸</div>
-            <div class="gift-body">
-                <h3>باقة الروك ستار ⭐</h3>
-                <p>جيتار كهربائي + مضخم صغير + أوتار + كابل الربط</p>
+            <div class="gift-info">
+                <h3>باقة الروك ستار</h3>
+                <p>جيتار كهربائي + مضخم صوت صغير + أوتار + كابل الربط</p>
                 <div class="gift-price">380 دينار</div>
-                <button class="btn-add" onclick="addToCart('باقة الروك ستار')">أضف للسلة</button>
+                <button class="btn-small" onclick="addToCart('باقة الروك ستار')">أضف للسلة</button>
             </div>
         </div>
 
-        <div class="gift-card reveal">
+        <div class="gift-card">
             <div class="gift-img">🥁</div>
-            <div class="gift-body">
-                <h3>طقم الإيقاع للأطفال</h3>
-                <p>دف + دربكة صغيرة + شيكر + مثلث — ممتع وتعليمي</p>
+            <div class="gift-info">
+                <h3>طقم الإيقاع الصغير</h3>
+                <p>دف + دربكة صغيرة + شيكر + مثلث — للأطفال والمبتدئين</p>
                 <div class="gift-price">60 دينار</div>
-                <button class="btn-add" onclick="addToCart('طقم الإيقاع للأطفال')">أضف للسلة</button>
+                <button class="btn-small" onclick="addToCart('طقم الإيقاع الصغير')">أضف للسلة</button>
             </div>
         </div>
 
-        <div class="gift-card reveal">
+        <div class="gift-card">
             <div class="gift-img">🎹</div>
-            <div class="gift-body">
+            <div class="gift-info">
                 <h3>كيبورد الأطفال التعليمي</h3>
-                <p>32 مفتاح ملون، نغمات حيوانات، أغانٍ تعليمية</p>
+                <p>32 مفتاح ملون، نغمات حيوانات، أغانٍ تعليمية ممتعة</p>
                 <div class="gift-price">40 دينار</div>
-                <button class="btn-add" onclick="addToCart('كيبورد الأطفال التعليمي')">أضف للسلة</button>
+                <button class="btn-small" onclick="addToCart('كيبورد الأطفال')">أضف للسلة</button>
             </div>
         </div>
 
-        <div class="gift-card reveal">
+        <div class="gift-card">
             <div class="gift-img">🎧</div>
-            <div class="gift-body">
+            <div class="gift-info">
                 <h3>سماعات الاستوديو</h3>
-                <p>احترافية مغلقة، صوت خام واضح، للمنتجين والموسيقيين</p>
+                <p>سماعات احترافية مغلقة، مناسبة للمنتجين والموسيقيين</p>
                 <div class="gift-price">120 دينار</div>
-                <button class="btn-add" onclick="addToCart('سماعات الاستوديو')">أضف للسلة</button>
+                <button class="btn-small" onclick="addToCart('سماعات الاستوديو')">أضف للسلة</button>
             </div>
         </div>
 
     </div>
 </div>
 
-<!-- Gift Guide Section -->
-<div style="background:var(--bg2); border-top:1px solid var(--border); border-bottom:1px solid var(--border); padding:70px 24px;">
-    <div style="max-width:1280px; margin:0 auto;">
-        <h2 class="section-title">كيف تختار <span>الهدية المناسبة؟</span></h2>
-        <div style="display:grid; grid-template-columns:repeat(auto-fill,minmax(220px,1fr)); gap:22px;">
-            <div style="background:var(--card); border:1px solid var(--border); border-radius:18px; padding:28px; text-align:center; transition:all 0.3s;" onmouseover="this.style.borderColor='rgba(245,166,35,0.4)'" onmouseout="this.style.borderColor='var(--border)'">
-                <div style="font-size:50px; margin-bottom:14px;">👶</div>
-                <h3 style="margin-bottom:10px; color:var(--gold);">للأطفال</h3>
-                <p style="color:var(--text-dim); font-size:14px; line-height:1.7;">كيبورد ملون أو طقم إيقاع صغير يُشعل شغفهم بالموسيقى منذ الصغر</p>
+<!-- Gift Guide -->
+<div style="background:#e3f2fd; padding:40px 20px; margin-top:20px;">
+    <div class="section" style="padding:0;">
+        <h2 class="section-title" style="color:#0D47A1;">كيف تختار الهدية المناسبة؟</h2>
+        <div style="display:grid; grid-template-columns:repeat(auto-fill,minmax(220px,1fr)); gap:20px;">
+            <div style="background:white; border-radius:12px; padding:25px; text-align:center; box-shadow:0 2px 8px rgba(0,0,0,0.08);">
+                <div style="font-size:50px; margin-bottom:12px;">👶</div>
+                <h3 style="margin-bottom:8px; color:#1565C0;">للأطفال</h3>
+                <p style="color:#666; font-size:14px;">كيبورد ملون، طقم إيقاع صغير، أو آلة بسيطة تُشعل شغفهم</p>
             </div>
-            <div style="background:var(--card); border:1px solid var(--border); border-radius:18px; padding:28px; text-align:center; transition:all 0.3s;" onmouseover="this.style.borderColor='rgba(245,166,35,0.4)'" onmouseout="this.style.borderColor='var(--border)'">
-                <div style="font-size:50px; margin-bottom:14px;">🎓</div>
-                <h3 style="margin-bottom:10px; color:var(--gold);">للطلاب</h3>
-                <p style="color:var(--text-dim); font-size:14px; line-height:1.7;">باقة المبتدئ الشاملة تعطيه كل ما يحتاجه للبدء فوراً</p>
+            <div style="background:white; border-radius:12px; padding:25px; text-align:center; box-shadow:0 2px 8px rgba(0,0,0,0.08);">
+                <div style="font-size:50px; margin-bottom:12px;">🎓</div>
+                <h3 style="margin-bottom:8px; color:#1565C0;">للطلاب</h3>
+                <p style="color:#666; font-size:14px;">باقة المبتدئ الشاملة أو بطاقة الهدية لاختيار ما يريد</p>
             </div>
-            <div style="background:var(--card); border:1px solid var(--border); border-radius:18px; padding:28px; text-align:center; transition:all 0.3s;" onmouseover="this.style.borderColor='rgba(245,166,35,0.4)'" onmouseout="this.style.borderColor='var(--border)'">
-                <div style="font-size:50px; margin-bottom:14px;">🎸</div>
-                <h3 style="margin-bottom:10px; color:var(--gold);">للمحترفين</h3>
-                <p style="color:var(--text-dim); font-size:14px; line-height:1.7;">سماعات الاستوديو أو طقم العناية — هدايا يقدّرها المحترف</p>
+            <div style="background:white; border-radius:12px; padding:25px; text-align:center; box-shadow:0 2px 8px rgba(0,0,0,0.08);">
+                <div style="font-size:50px; margin-bottom:12px;">🎸</div>
+                <h3 style="margin-bottom:8px; color:#1565C0;">للمحترفين</h3>
+                <p style="color:#666; font-size:14px;">سماعات الاستوديو أو طقم العناية بالآلة الاحترافي</p>
             </div>
-            <div style="background:var(--card); border:1px solid var(--border); border-radius:18px; padding:28px; text-align:center; transition:all 0.3s;" onmouseover="this.style.borderColor='rgba(245,166,35,0.4)'" onmouseout="this.style.borderColor='var(--border)'">
-                <div style="font-size:50px; margin-bottom:14px;">💡</div>
-                <h3 style="margin-bottom:10px; color:var(--gold);">غير متأكد؟</h3>
-                <p style="color:var(--text-dim); font-size:14px; line-height:1.7;">بطاقة الهدية الخيار الأذكى دائماً — يختار ما يحب بنفسه</p>
+            <div style="background:white; border-radius:12px; padding:25px; text-align:center; box-shadow:0 2px 8px rgba(0,0,0,0.08);">
+                <div style="font-size:50px; margin-bottom:12px;">💡</div>
+                <h3 style="margin-bottom:8px; color:#1565C0;">غير متأكد؟</h3>
+                <p style="color:#666; font-size:14px;">بطاقة الهدية الخيار المثالي دائماً — يختار ما يحب</p>
             </div>
         </div>
     </div>
@@ -156,7 +147,7 @@
 <footer>
     <div class="footer-grid">
         <div>
-            <div class="footer-logo">🎵 MOSIQATI</div>
+            <h3>🎵 موسيقاتي</h3>
             <p>الرائد في بيع الآلات الموسيقية في الأردن منذ عام 2010.</p>
         </div>
         <div>
@@ -176,11 +167,11 @@
         </div>
     </div>
     <div class="footer-bottom">
-        <p>© 2026 موسيقاتي MOSIQATI — جميع الحقوق محفوظة</p>
+        <p>© 2026 موسيقاتي - جميع الحقوق محفوظة</p>
     </div>
 </footer>
 
-<div class="notification" id="notification"></div>
+<div class="notification" id="notification">✅ تمت الإضافة إلى السلة!</div>
 <script src="script.js"></script>
 </body>
 </html>
