@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>موسيقاتي | MOSIQATI — المتجر</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header id="mainHeader">
+    <nav>
+        <div class="logo">🎵 MOSIQATI</div>
+        <ul>
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="store.html" class="active">المتجر</a></li>
+            <li><a href="gifts.html">الهدايا</a></li>
+            <li><a href="offers.html">العروض</a></li>
+            <li><a href="about.html">نحن من</a></li>
+            <li><a href="contact.html" class="nav-cta">تواصل معنا</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="page-banner">
+    <h1>🎸 <span>المتجر</span></h1>
+    <p>تشكيلة واسعة من أفضل الآلات الموسيقية العالمية</p>
+</div>
+
+<div class="section">
+    <!-- Filter Tabs -->
+    <div class="filter-tabs">
+        <button class="filter-tab active" onclick="filterProducts('all',this)">🎵 الكل</button>
+        <button class="filter-tab" onclick="filterProducts('guitar',this)">🎸 جيتار</button>
+        <button class="filter-tab" onclick="filterProducts('piano',this)">🎹 بيانو وكيبورد</button>
+        <button class="filter-tab" onclick="filterProducts('drums',this)">🥁 إيقاع</button>
+        <button class="filter-tab" onclick="filterProducts('strings',this)">🪗 وتريات</button>
+        <button class="filter-tab" onclick="filterProducts('wind',this)">🎺 نفخيات</button>
+    </div>
+
+    <div class="products-grid" id="storeGrid">
+
+        <div class="product-card reveal" data-cat="guitar">
+            <span class="badge badge-hot">🔥 الأكثر مبيعاً</span>
+            <span class="product-icon">🎸</span>
+            <h3>جيتار كلاسيكي</h3>
+            <p>خشب أرز طبيعي، 6 أوتار، للمبتدئين والمحترفين</p>
+            <div class="price">150 دينار</div>
+            <button class="btn-add" onclick="addToCart('جيتار كلاسيكي')">أضف للسلة</button>
+        </div>
+
+        <div class="product-card reveal" data-cat="guitar">
+            <span class="badge badge-sale">خصم 15%</span>
+            <span class="product-icon">🎸</span>
+            <h3>جيتار كهربائي Fender</h3>
+            <p>جسم صلب، 22 فريت، صوت احترافي لكل الأنواع</p>
+            <div class="price">480 دينار <span class="price-old">565</span></div>
+            <button class="btn-add" onclick="addToCart('جيتار كهربائي Fender')">أضف للسلة</button>
+        </div>
+
+        <div class="product-card reveal" data-cat="guitar">
+            <span class="badge badge-new">جديد</span>
+            <span class="product-icon">🎸</span>
+            <h3>جيتار باس 4 أوتار</h3>
+            <p>مناسب لجميع أنواع الموسيقى، مع حقيبة الحمل</p>
+            <div class="price">220 دينار</div>
+            <button class="btn-add" onclick="addToCart('جيتار باس')">أضف للسلة</button>
+        </div>
+
+        <div class="product-card reveal" data-cat="piano">
+            <span class="badge badge-sale">خصم 20%</span>
+            <span class="product-icon">🎹</span>
+            <h3>بيانو رقمي 88 مفتاح</h3>
+            <p>حساسية لمس متكاملة، صوت احترافي، مثالي للبيت</p>
+            <div class="price">640 دينار <span class="price-old">800</span></div>
+            <button class="btn-add" onclick="addToCart('بيانو رقمي 88 مفتاح')">أضف للسلة</button>
+        </div>
+
+        <div class="product-card reveal" data-cat="piano">
+            <span class="badge badge-new">جديد</span>
+            <span class="product-icon">🎹</span>
+            <h3>كيبورد 61 مفتاح</h3>
+            <p>400 صوت، 150 إيقاع، مدمج مع سماعات</p>
+            <div class="price">180 دينار</div>
+            <button class="btn-add" onclick="addToCart('كيبورد 61 مفتاح')">أضف للسلة</button>
+        </div>
+
+        <div class="product-card reveal" data-cat="piano">
+            <span class="badge badge-hot">🏅 مميز</span>
+            <span class="product-icon">🎹</span>
+            <h3>أورغ كنيسة احترافي</h3>
+            <p>76 مفتاح، صوت أورغ أصيل، مناسب للكنيسة والمسرح</p>
+            <div class="price">1200 دينار</div>
+            <button class="btn-add" onclick="addToCart('أورغ احترافي')">أضف للسلة</button>
+        </div>
+
+        <div class="product-card reveal" data-cat="drums">
+            <span class="product-icon">🥁</span>
+            <h3>طقم درمز أكوستيك</h3>
+            <p>5 قطع كامل التجهيزات، حامل وطبلة ثلاثية</p>
+            <div class="price">350 دينار</div>
+            <button class="btn-add" onclick="addToCart('طقم درمز أكوستيك')">أضف للسلة</button>
+        </div>
+
+        <div class="product-card reveal" data-cat="drums">
+            <span class="badge badge-new">جديد</span>
+            <span class="product-icon">🥁</span>
+            <h3>درمز إلكتروني صامت</h3>
+            <p>مثالي للتدريب في البيت، صوت سماعات قابل للضبط</p>
+            <div class="price">520 دينار</div>
+            <button class="btn-add" onclick="addToCart('درمز إلكتروني')">أضف للسلة</button>
+        </div>
+
+        <div class="product-card reveal" data-cat="drums">
+            <span class="badge badge-hot">🔥 شعبي</span>
+            <span class="product-icon">🪘</span>
+            <h3>دربكة شرقية طين</h3>
+            <p>صنع يدوي تقليدي، صوت مدوّي أصيل</p>
+            <div class="price">65 دينار</div>
+            <button class="btn-add" onclick="addToCart('دربكة شرقية')">أضف للسلة</button>
+        </div>
+
+        <div class="product-card reveal" data-cat="strings">
+            <span class="badge badge-hot">🏅 مميز</span>
+            <span class="product-icon">🪗</span>
+            <h3>عود عربي أصيل</h3>
+            <p>خشب طبيعي، 11 وتر، صنع يدوي بالكامل</p>
+            <div class="price">200 دينار</div>
+            <button class="btn-add" onclick="addToCart('عود عربي')">أضف للسلة</button>
+        </div>
+
+        <div class="product-card reveal" data-cat="strings">
+            <span class="badge badge-sale">خصم 10%</span>
+            <span class="product-icon">🎻</span>
+            <h3>كمان كلاسيكي</h3>
+            <p>مع الحقيبة والقوس والرزين، مناسب للمبتدئين</p>
+            <div class="price">160 دينار <span class="price-old">178</span></div>
+            <button class="btn-add" onclick="addToCart('كمان كلاسيكي')">أضف للسلة</button>
+        </div>
+
+        <div class="product-card reveal" data-cat="wind">
+            <span class="product-icon">🎺</span>
+            <h3>ترومبيت نحاسية</h3>
+            <p>نحاس عالي الجودة، مع حقيبة الحمل والمونيق</p>
+            <div class="price">280 دينار</div>
+            <button class="btn-add" onclick="addToCart('ترومبيت')">أضف للسلة</button>
+        </div>
+
+        <div class="product-card reveal" data-cat="wind">
+            <span class="badge badge-new">جديد</span>
+            <span class="product-icon">🎷</span>
+            <h3>ساكسفون ألطو</h3>
+            <p>نحاس ذهبي، مناسب للجاز والموسيقى الكلاسيكية</p>
+            <div class="price">450 دينار</div>
+            <button class="btn-add" onclick="addToCart('ساكسفون')">أضف للسلة</button>
+        </div>
+
+        <div class="product-card reveal" data-cat="wind">
+            <span class="product-icon">🪈</span>
+            <h3>ناي شرقي</h3>
+            <p>ريد طبيعي، أصيل الصوت، عدة درجات متاحة</p>
+            <div class="price">35 دينار</div>
+            <button class="btn-add" onclick="addToCart('ناي شرقي')">أضف للسلة</button>
+        </div>
+
+    </div>
+</div>
+
+<footer>
+    <div class="footer-grid">
+        <div>
+            <div class="footer-logo">🎵 MOSIQATI</div>
+            <p>الرائد في بيع الآلات الموسيقية في الأردن منذ عام 2010.</p>
+        </div>
+        <div>
+            <h3>روابط سريعة</h3>
+            <a href="index.html">الرئيسية</a>
+            <a href="store.html">المتجر</a>
+            <a href="gifts.html">الهدايا</a>
+            <a href="offers.html">العروض</a>
+            <a href="about.html">نحن من</a>
+            <a href="contact.html">تواصل معنا</a>
+        </div>
+        <div>
+            <h3>تواصل معنا</h3>
+            <p>📍 عمان، شارع الرينبو، الأردن</p>
+            <p>📞 00962-6-1234567</p>
+            <p>✉️ info@mosiqati.jo</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>© 2026 موسيقاتي MOSIQATI — جميع الحقوق محفوظة</p>
+    </div>
+</footer>
+
+<div class="notification" id="notification"></div>
+<script src="script.js"></script>
+</body>
+</html>
